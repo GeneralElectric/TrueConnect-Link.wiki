@@ -1,0 +1,1 @@
+TrueConnect-Link can be installed on all the major platforms, in fact due to the low resource requirements of it's software is can be installed on devices a small as the [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
