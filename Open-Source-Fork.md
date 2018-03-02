@@ -1,0 +1,3 @@
+Because TrueConnect-Link has been released as [Open Source on GitHub](https://github.com/GeneralElectric/TrueConnect-Link) the customer can not only download and compile the source code, but the GE Open Source Licences permits them to modify it to integrate it with their own software with no obligation to publish those changes.
+
+If third parties wish to make contributions to the code base of TrueConnect-Link they submit pull requests that is synced with the current master branch, whilst GE may consider these contributions it is under no obligation to accept them.
