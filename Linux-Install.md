@@ -1,4 +1,4 @@
-Install and setup of TrueConnect-Link on a Linux server is fairly straightforward, a number of pre-compiled executables are available under the [latest release](https://github.build.ge.com/ADF/trueconnect-link/releases) which can be installed on the server that has access to the data. If there are no binaries for the environment you are deploying to, one can be built on site, see [Open Source Build](Open-Source-Build)
+Install and setup of TrueConnect-Link on a Linux server is fairly straightforward, a number of pre-compiled executables are available under the [latest release](https://github.com/GeneralElectric/TrueConnect-Link/releases) which can be installed on the server that has access to the data. If there are no binaries for the environment you are deploying to, one can be built on site, see [Open Source Build](Open-Source-Build)
 
 Once you have your executable "TrueConnectLink" it needs to set it up to work on that server and configured to collect files and send them to Predix via TrueConnect.
 
